@@ -8,7 +8,7 @@ git push origin 2.0.4
 ```
 
 ### Bloom Release
-Launch bloom release to update the content of the `webots_ros-release` repo. Here is an example for kinetic but the same procedure is valid for other versions of ROS (e.g. lunar and melodic).
+Launch bloom release to update the content of the [webots_ros-release](https://github.com/omichel/webots_ros-release) repo. Here is an example for kinetic but the same procedure is valid for other versions of ROS (e.g. lunar and melodic).
 ```
 bloom-release --rosdistro kinetic --track kinetic webots_ros --edit
 ```
