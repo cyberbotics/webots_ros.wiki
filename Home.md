@@ -13,11 +13,11 @@ Launch bloom release to update the content of the [webots_ros-release](https://g
 bloom-release --rosdistro kinetic --track kinetic webots_ros --edit
 ```
 You can say yes to all the default options (except for last one), which should be:
-* **Repository Name:**: webots_ros
-* **Upstream Repository URI:**: https://github.com/omichel/webots_ros.git
-* **Upstream VCS Type:**: git
-* **Version & Release Tag:**: should match the version (or `{auto}`)
-* **Upstream Devel Branch:**: kinetic
+* **Repository Name:** webots_ros
+* **Upstream Repository URI:** https://github.com/omichel/webots_ros.git
+* **Upstream VCS Type:** git
+* **Version & Release Tag:** should match the version (or `{auto}`)
+* **Upstream Devel Branch:** kinetic
 * **ROS Distro:** kinetic
 * **Patches Directory:** None
 * **Release Repository Push URL:** None (This indicates that the default release url should be used.)
