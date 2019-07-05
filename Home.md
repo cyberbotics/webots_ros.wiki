@@ -1,7 +1,7 @@
 ## Updating the Packages
 
 ### Tag
-Create a tag corresponding to the version (specified in `package.xml`):
+Make sure that every branch version is up to date and create a tag corresponding to the version (specified in `package.xml`):
 ```
 git tag -a 2.0.4 -m "Version 2.0.4"
 git push origin 2.0.4
