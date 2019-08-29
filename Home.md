@@ -8,13 +8,13 @@ git push origin 2.0.4
 ```
 
 ### Bloom Release
-Launch bloom release to update the content of the [webots_ros-release](https://github.com/omichel/webots_ros-release) repo. Here is an example for kinetic but the same procedure is valid for other versions of ROS (e.g. melodic).
+Launch bloom release to update the content of the [webots_ros-release](https://github.com/cyberbotics/webots_ros-release) repo. Here is an example for kinetic but the same procedure is valid for other versions of ROS (e.g. melodic).
 ```
 bloom-release --rosdistro kinetic --track kinetic webots_ros --edit
 ```
 You can say yes to all the default options (except for last one), which should be:
 * **Repository Name:** webots_ros
-* **Upstream Repository URI:** https://github.com/omichel/webots_ros.git
+* **Upstream Repository URI:** https://github.com/cyberbotics/webots_ros.git
 * **Upstream VCS Type:** git
 * **Version & Release Tag:** should match the version (or `{auto}`)
 * **Upstream Devel Branch:** kinetic
