@@ -24,7 +24,7 @@ You can say yes to all the default options (except for last one), which should b
 * **Repository Name:** webots_ros
 * **Upstream Repository URI:** https://github.com/cyberbotics/webots_ros.git
 * **Upstream VCS Type:** git
-* **Version & Release Tag:** should match the version (or `{auto}`)
+* **Version & Release Tag:** should match the version, e.g, 2.1.1 (or `{auto}`)
 * **Upstream Devel Branch:** kinetic
 * **ROS Distro:** kinetic
 * **Patches Directory:** None
