@@ -5,8 +5,8 @@ Make sure `python` command point to python2 and not python3.
 ### Tag
 Make sure that every branch version is up to date and create a tag corresponding to the version (specified in `package.xml`):
 ```
-git tag -a 2.0.4 -m "Version 2.0.4"
-git push origin 2.0.4
+git tag -a 2.1.1 -m "Version 2.1.1"
+git push origin 2.1.1
 ```
 
 ### Bloom Release
