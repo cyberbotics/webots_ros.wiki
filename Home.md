@@ -9,6 +9,12 @@ git tag -a 2.1.1 -m "Version 2.1.1"
 git push origin 2.1.1
 ```
 
+### Install ROS
+
+On Ubuntu 16.04, you should install kinetic.
+On Ubuntu 18.04, you should install melodic.
+On Ubuntu 20.04 and up, you should install noetic.
+
 ### Bloom Release
 Launch bloom release to update the content of the [webots_ros-release](https://github.com/cyberbotics/webots_ros-release) repo. Here is an example for kinetic but the same procedure is valid for other versions of ROS (melodic and noetic).
 ```
