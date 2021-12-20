@@ -11,8 +11,7 @@ git push origin 2.1.1
 
 ### Install ROS
 
-- On Ubuntu 16.04, you should install ROS kinetic.
-- On Ubuntu 18.04, you should install ROS melodic.
+- Ubuntu 18.04 and ROS melodic are no more supported.
 - On Ubuntu 20.04 and up, you should install ROS noetic.
 
 Run:
