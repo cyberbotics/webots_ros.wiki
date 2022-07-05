@@ -21,20 +21,6 @@ sudo rosdep init
 rosdep update
 ```
 
-### Update `webots://` URLs
-`webots://` URLs in the world files must be converted to the `raw.githubusercontent.com` format before creating the package. To do so, run the script in the repository directory:
-
-```bash
-python ./scripts/update_urls.py R2022b
-```
-Replace the Webots version argument (`R2022b` here) with the one associated with your release. 
-
-Note: you can always revert the conversion by running the script with the `webots` argument:
-
-```bash
-python ./scripts/update_urls.py webots
-```
-
 ### Bloom Release
 Launch bloom release to update the content of the [webots_ros-release](https://github.com/cyberbotics/webots_ros-release) repo. Here is an example for noetic but the same procedure is valid for other versions of ROS (melodic and noetic).
 ```bash
