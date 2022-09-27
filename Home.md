@@ -1,3 +1,10 @@
+## Release Status
+
+Whenever a change is committed to the master branch of this repository, we should create a new version and ensure it is [listed for the next sync of the ROS Noetic](http://repositories.ros.org/status_page/ros_noetic_default.html?q=SYNC) distribution.
+The new version of the Webots ROS package should appear in the SYNC list (usually at the bottom) with the following icons:
+
+![image](https://user-images.githubusercontent.com/1264964/192453002-d3d41344-ae03-4018-8050-cc42d84ddb36.png)
+
 ## Updating the Packages
 
 Make sure `python` command point to python2 and not python3.
